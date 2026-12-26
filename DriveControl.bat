@@ -318,7 +318,7 @@ $cmbTune.SelectedIndex = 0
 $btnConfirm = New-Ctl Button "1. Confirm parameters" 10 532 220 40 11
 $btnLoad = New-Ctl Button "2. Load into drive" 240 532 220 40 11
 $btnTune = New-Ctl Button "3. Autotune" 10 578 450 40 11
-$lblMsg = New-Ctl Label "Select the fan size." 10 624 450 62 10
+$lblMsg = New-Ctl Label "select the fan size first." 10 624 450 62 10
 
 # --- middle column: live data
 $lblState = New-Ctl Label "Not connected" 470 8 290 30 15
